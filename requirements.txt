@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+facenet-pytorch
+pillow
+python-dotenv
+pgvector
+minio>=7.1.14
+pika
+deepface
+boto3
+tf-keras
+psycopg2-binary
+python-multipart
